@@ -1,0 +1,189 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header styles */
+.site-header {
+  background-color:black;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+/* Navigation */
+.site-nav .nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-nav .nav-list li a {
+  text-decoration: none;
+  color:white;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.site-nav .nav-list li a:hover {
+  color: #0070f3; /* Primary accent color */
+}
+
+/* Call to Action Button */
+.header-cta .btn-primary {
+  text-decoration: none;
+  background-color: #0070f3;
+  color: #ffffff;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.header-cta .btn-primary:hover {
+  background-color: #005bb5;
+}
+
+/* Responsive: collapse nav on smaller screens */
+@media (max-width: 768px) {
+  .site-nav {
+    display: none; /* You can change this to a hamburger menu */
+  }
+
+  .header-inner {
+    justify-content: space-between;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Footer styles */
+.site-footer {
+  background-color: #1f2937;  /* dark grey / blueish */
+  color: #ffffff;
+  padding: 40px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+  min-width: 200px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #e5e7eb; /* light grey */
+}
+
+.footer-section p,
+.footer-section ul,
+.footer-section a {
+  color: #d1d5db;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-section ul li a:hover {
+  color: #60a5fa;  /* blue shade */
+}
+
+/* Social icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.social-icons a {
+  color: #d1d5db;
+  font-size: 1.2rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.social-icons a:hover {
+  color: #60a5fa;
+  transform: scale(1.1);
+}
+
+/* Footer bottom */
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  border-top: 1px solid #374151;
+  padding-top: 20px;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-section {
+    min-width: 100%;
+  }
+}
+
